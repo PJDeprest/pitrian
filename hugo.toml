@@ -27,12 +27,6 @@ defaultContentLanguage = 'nl'
       name = 'Technology'
       url = '/technology/'
       weight = 3
-    
-    [[languages.en.menu.main]]
-      identifier = 'ai-workflow'
-      name = 'AI workflow'
-      url = '/ai-workflow/'
-      weight = 4
 
     [[languages.en.menu.main]]
       identifier = 'work'
@@ -65,12 +59,6 @@ defaultContentLanguage = 'nl'
       name = 'Technologie'
       url = '/technology/'
       weight = 3
-    
-    [[languages.nl.menu.main]]
-      identifier = 'ai-workflow'
-      name = 'AI-workflow'
-      url = '/ai-workflow/'
-      weight = 4
 
     [[languages.nl.menu.main]]
       identifier = 'work'
