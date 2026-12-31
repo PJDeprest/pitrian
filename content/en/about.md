@@ -9,7 +9,7 @@ I do my best work on complex problems that span multiple domains, where domain j
 
 I deliver complete solutions: from database design through backend logic to an interface people use every day.
 
-I prefer small, tight-knit teams that own a product end to end. I treat frontend, backend, database and operations as one whole. Short lines and personal contact work best for me.
+I prefer small, tight-knit teams that own a product end to end. I treat frontend, backend, database and operations as one whole. Direct communication and personal contact work best for me.
 
 ## Background
 
@@ -17,7 +17,7 @@ I studied economics and international relations at Ghent University. In my final
 
 I bought shares in the first funding round since the company was founded, and took the technical lead in a team of two to three engineers. For ten years I helped build the procurement platform, from analysis and design to deployment and operations.
 
-In 2020 I founded Fiscalo with a few friends, as a side project. During the corona lockdowns it took off. Fiscalo was a calculation tool that Belgian accountants used to optimize the remuneration of company directors: a translation of complex fiscal legislation into workable software. In 2025, Securex, one of Belgium's largest social secretariats, acquired Fiscalo.
+In 2020 I founded Fiscalo with a few friends, as a side project. During the Covid lockdowns it took off. Fiscalo was a calculation tool that Belgian accountants used to optimize the remuneration of company directors: a translation of complex fiscal legislation into workable software. In 2025, Securex, one of Belgium's largest payroll and HR service providers, acquired Fiscalo.
 
 Since then I've worked at Securex as a consultant. The whole Fiscalo team moved over with me. In the first year we rebuilt the product into the Business Owner Tool, shaped around what Securex needed. After that I moved into the architecture team. In practice I spend most of my time in a product team dedicated to a single product, where architecture, analysis and development are in the same hands.
 

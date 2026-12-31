@@ -5,7 +5,7 @@ description: "Portfolio of software projects: TenderWolf - European tender aggre
 
 ## TenderWolf
 
-TenderWolf aggregates governmental tenders from across Europe into one search engine. Thousands of tenders come in daily from Belgium, France, Luxembourg, and the Netherlands, including Belgian municipality decisions that precede formal tenders. The rest of the EU is covered through the European tender platform.
+TenderWolf aggregates government tenders from across Europe into one search engine. Thousands of tenders come in daily from Belgium, France, Luxembourg, and the Netherlands, including Belgian municipal decisions that precede formal tenders. The rest of the EU is covered through the European tender platform.
 
 Search is fuzzy and extends into specification documents. Filters are plentiful: location, deadline, procedure, sector, selection criteria, and dozens of other combinations. Results are sorted based on tenders you follow or mark as interesting. For a quick overview: AI summaries of tender documents and technical specifications are available.
 
@@ -23,6 +23,6 @@ The target audience was accountants, who used it to advise their clients on comp
 
 Technically, the challenge was translating Belgian tax law into maintainable code. The legislation is complex, and the calculations are not always logically structured. The art was keeping that complexity from bleeding into the code.
 
-In 2025, Securex, one of Belgium's largest social secretariats, acquired Fiscalo along with its team. Over the following year we rebuilt it into Securex's Business Owner Tool: part of the MySecurex portal, free for partner accountants, and connected directly to Securex's payroll engine and social insurance fund.
+In 2025, Securex, one of Belgium's largest payroll and HR service providers, acquired Fiscalo along with its team. Over the following year we rebuilt it into Securex's Business Owner Tool: part of the MySecurex portal, free for partner accountants, and connected directly to Securex's payroll engine and social insurance fund.
 
 **[securex.be/nl/accountants/bedrijfsleiderstool](https://www.securex.be/nl/accountants/bedrijfsleiderstool)**
