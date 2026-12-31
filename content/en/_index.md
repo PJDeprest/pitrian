@@ -1,10 +1,10 @@
 ---
 title: "I build software"
-description: "From problem to working product. I translate complex domains and specialized jargon into software that works. Founder of Fiscalo, co-founder of TenderWolf. Based in Ghent."
+description: "From problem to working product. I translate complex domains and specialized jargon into software that works. Founder of Fiscalo, ten years as an engineer at TenderWolf. Based in Ghent."
 ---
 
 From problem to working product. I translate complex domains and specialized jargon into software that works.
 
-Founder of Fiscalo. Co-founder of TenderWolf.
+Founder of Fiscalo. Ten years as an engineer at TenderWolf.
 
 Based in Ghent.

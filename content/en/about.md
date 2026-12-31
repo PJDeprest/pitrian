@@ -1,6 +1,6 @@
 ---
 title: "About Pieter-Jan Deprest"
-description: "Full-stack software consultant specializing in complex domains and tight integrations. Co-founder of TenderWolf, founder of Fiscalo. Based in Ghent, Belgium."
+description: "Full-stack software consultant specializing in complex domains and tight integrations. Founder of Fiscalo, ten years as an engineer at TenderWolf. Based in Ghent, Belgium."
 ---
 
 ## How I work
@@ -15,7 +15,7 @@ I prefer small, tight-knit teams that own a product end to end. I treat frontend
 
 I studied economics and international relations at Ghent University. In my final year I got involved with TenderWolf. That's where I learned to program, by building the platform.
 
-I co-founded TenderWolf and grew into its lead engineer. For ten years I helped build the procurement platform, from analysis and design to deployment and operations.
+I bought shares in the first funding round since the company was founded, and took the technical lead in a team of two to three engineers. For ten years I helped build the procurement platform, from analysis and design to deployment and operations.
 
 In 2020 I founded Fiscalo with a few friends, as a side project. During the corona lockdowns it took off. Fiscalo is a payroll application for Belgian accountants: a translation of complex fiscal legislation into workable software. In 2025, Securex, one of Belgium's largest social secretariats, acquired Fiscalo.
 
