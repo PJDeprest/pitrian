@@ -13,9 +13,9 @@ Ik werk het liefst in kleine, hechte teams die een product van begin tot eind in
 
 ## Achtergrond
 
-Ik studeerde economie en internationale betrekkingen aan de UGent. In mijn laatste jaar raakte ik betrokken bij TenderWolf. Daar leerde ik programmeren, door het platform mee te bouwen.
+Ik studeerde economie en internationale betrekkingen aan de UGent. In mijn laatste jaar stond ik mee aan de wieg van TenderWolf. Daar leerde ik programmeren, door het platform mee te bouwen.
 
-Bij de eerste kapitaalronde sinds de oprichting kocht ik aandelen, en ik nam de technische leiding in een team van twee à drie engineers. Tien jaar lang bouwde ik mee aan het aanbestedingsplatform, van analyse en design tot deployment en operations.
+Later werd ik aandeelhouder en nam ik de technische leiding in een klein team. Tien jaar lang bouwde ik mee aan het aanbestedingsplatform, van analyse en design tot deployment en operations.
 
 In 2020 richtte ik Fiscalo op met enkele vrienden, als zijproject. Tijdens de coronalockdowns kreeg het vleugels. Fiscalo was een rekentool waarmee Belgische accountants de verloning van bedrijfsleiders optimaliseerden: een vertaling van complexe fiscale wetgeving naar werkbare software. In 2025 nam Securex, een van de grootste sociaal secretariaten van België, Fiscalo over.
 

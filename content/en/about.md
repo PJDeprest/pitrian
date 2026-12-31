@@ -13,9 +13,9 @@ I prefer small, tight-knit teams that own a product end to end. I treat frontend
 
 ## Background
 
-I studied economics and international relations at Ghent University. In my final year I got involved with TenderWolf. That's where I learned to program, by building the platform.
+I studied economics and international relations at Ghent University. In my final year I helped get TenderWolf off the ground. That's where I learned to program, by building the platform.
 
-I bought shares in the first funding round since the company was founded, and took the technical lead in a team of two to three engineers. For ten years I helped build the procurement platform, from analysis and design to deployment and operations.
+Later I became a shareholder and took the technical lead in a small team. For ten years I helped build the procurement platform, from analysis and design to deployment and operations.
 
 In 2020 I founded Fiscalo with a few friends, as a side project. During the Covid lockdowns it took off. Fiscalo was a calculation tool that Belgian accountants used to optimize the remuneration of company directors: a translation of complex fiscal legislation into workable software. In 2025, Securex, one of Belgium's largest payroll and HR service providers, acquired Fiscalo.
 
