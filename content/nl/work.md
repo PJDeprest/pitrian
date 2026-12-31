@@ -11,7 +11,7 @@ De zoekfunctie is fuzzy en doorzoekt ook specificatiedocumenten. Filters zijn er
 
 Bedrijven gebruiken TenderWolf om opdrachten te vinden waarop ze willen inschrijven. Overheden gebruiken het om inspiratie op te doen bij gelijkaardige aanbestedingen van andere instanties.
 
-Technisch draait het platform op scrapingcycli die elk uur betrouwbaar moeten draaien. Opdrachten komen binnen in allerlei formaten. Een aparte parsinglaag stuurt elk document naar de juiste verwerking op basis van het bestandstype. De uitdaging zit in het gestructureerd en onderhoudbaar verwerken van die veelheid aan formaten uit verschillende bronnen.
+Technisch steunt het platform op scrapingcycli die elk uur betrouwbaar moeten draaien. Opdrachten komen binnen in allerlei formaten. Een aparte parsinglaag stuurt elk document naar de juiste verwerking op basis van het bestandstype. De uitdaging zit in het gestructureerd en onderhoudbaar verwerken van die veelheid aan formaten uit verschillende bronnen.
 
 **[tenderwolf.com](https://tenderwolf.com)**
 
