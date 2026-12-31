@@ -1,6 +1,6 @@
 ---
 title: "Work"
-description: "Portfolio of software projects: TenderWolf - European tender aggregation platform, and Fiscalo - Belgian payroll tax calculator for accountants."
+description: "Portfolio of software projects: TenderWolf - European tender aggregation platform, and Fiscalo - Belgian calculation tool for the remuneration of company directors."
 ---
 
 ## TenderWolf

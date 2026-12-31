@@ -1,6 +1,6 @@
 ---
 title: "Werk"
-description: "Portfolio van softwareprojecten: TenderWolf - Europees aanbestedingsplatform, en Fiscalo - Belgische loonapplicatie voor accountants."
+description: "Portfolio van softwareprojecten: TenderWolf - Europees aanbestedingsplatform, en Fiscalo - Belgische rekentool voor de verloning van bedrijfsleiders."
 ---
 
 ## TenderWolf
