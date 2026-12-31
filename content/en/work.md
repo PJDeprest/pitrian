@@ -17,11 +17,11 @@ Technically, the platform runs on scraping cycles that must execute reliably eve
 
 ## Fiscalo
 
-Fiscalo calculates taxes for company directors who pay themselves a salary from their own company. The full fiscal situation is taken into account: salary configuration with all its components, family composition, social contributions, company tax, personal income tax, pension accrual. The tool shows different scenarios, allowing users to compare and optimize their situation.
+Fiscalo calculated taxes for company directors who paid themselves a salary from their own company. The full fiscal situation was taken into account: salary configuration with all its components, family composition, social contributions, company tax, personal income tax, pension accrual. The tool showed different scenarios, allowing users to compare and optimize their situation.
 
-The target audience is accountants, who use it to advise their clients on complex matters.
+The target audience was accountants, who used it to advise their clients on complex matters.
 
-Technically, the challenge is translating Belgian tax law into maintainable code. The legislation is complex, and the calculations are not always logically structured. The art is keeping that complexity from bleeding into the code.
+Technically, the challenge was translating Belgian tax law into maintainable code. The legislation is complex, and the calculations are not always logically structured. The art was keeping that complexity from bleeding into the code.
 
 In 2025, Securex, one of Belgium's largest social secretariats, acquired Fiscalo along with its team. Over the following year we rebuilt it into Securex's Business Owner Tool: part of the MySecurex portal, free for partner accountants, and connected directly to Securex's payroll engine and social insurance fund.
 

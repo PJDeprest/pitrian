@@ -17,11 +17,11 @@ Technisch draait het platform op scrapingcycli die elk uur betrouwbaar moeten dr
 
 ## Fiscalo
 
-Fiscalo berekent belastingen voor bedrijfsleiders die zichzelf een loon uitbetalen vanuit hun eigen vennootschap. De volledige fiscale situatie wordt meegenomen: loonconfiguratie met alle componenten, gezinssamenstelling, sociale bijdragen, vennootschapsbelasting, personenbelasting, pensioenopbouw. De tool toont verschillende scenario's waarmee gebruikers hun situatie kunnen vergelijken en optimaliseren.
+Fiscalo berekende belastingen voor bedrijfsleiders die zichzelf een loon uitbetaalden vanuit hun eigen vennootschap. De volledige fiscale situatie werd meegenomen: loonconfiguratie met alle componenten, gezinssamenstelling, sociale bijdragen, vennootschapsbelasting, personenbelasting, pensioenopbouw. De tool toonde verschillende scenario's waarmee gebruikers hun situatie konden vergelijken en optimaliseren.
 
-De doelgroep zijn accountants, die er hun klanten mee adviseren over complexe materie.
+De doelgroep waren accountants, die er hun klanten mee adviseerden over complexe materie.
 
-Technisch is de uitdaging het vertalen van Belgische fiscale wetgeving naar onderhoudbare code. Die wetgeving is complex, en de berekeningen zijn niet altijd logisch opgebouwd. De kunst is om die complexiteit niet te laten doorsijpelen in de code.
+Technisch was de uitdaging het vertalen van Belgische fiscale wetgeving naar onderhoudbare code. Die wetgeving is complex, en de berekeningen zijn niet altijd logisch opgebouwd. De kunst was om die complexiteit niet te laten doorsijpelen in de code.
 
 In 2025 nam Securex, een van de grootste sociaal secretariaten van België, Fiscalo en het team over. In het jaar dat volgde bouwden we het om tot de Bedrijfsleiderstool van Securex: onderdeel van MySecurex, gratis voor partneraccountants, en rechtstreeks gekoppeld aan de loonmotor en het sociaal verzekeringsfonds van Securex.
 

@@ -17,7 +17,7 @@ Ik studeerde economie en internationale betrekkingen aan de UGent. In mijn laats
 
 Bij de eerste kapitaalronde sinds de oprichting kocht ik aandelen, en ik nam de technische leiding in een team van twee à drie engineers. Tien jaar lang bouwde ik mee aan het aanbestedingsplatform, van analyse en design tot deployment en operations.
 
-In 2020 richtte ik Fiscalo op met enkele vrienden, als zijproject. Tijdens de coronalockdowns kreeg het vleugels. Fiscalo is een rekentool waarmee Belgische accountants de verloning van bedrijfsleiders optimaliseren: een vertaling van complexe fiscale wetgeving naar werkbare software. In 2025 nam Securex, een van de grootste sociaal secretariaten van België, Fiscalo over.
+In 2020 richtte ik Fiscalo op met enkele vrienden, als zijproject. Tijdens de coronalockdowns kreeg het vleugels. Fiscalo was een rekentool waarmee Belgische accountants de verloning van bedrijfsleiders optimaliseerden: een vertaling van complexe fiscale wetgeving naar werkbare software. In 2025 nam Securex, een van de grootste sociaal secretariaten van België, Fiscalo over.
 
 Sindsdien werk ik als consultant bij Securex. Het volledige Fiscalo-team stapte mee over. Het eerste jaar bouwden we het product om tot de Bedrijfsleiderstool, afgestemd op wat Securex nodig had. Daarna stapte ik over naar het architectenteam. In de praktijk werk ik vooral in een productteam dat zich volledig op één product toelegt, waar architectuur, analyse en ontwikkeling in dezelfde handen liggen.
 
