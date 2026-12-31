@@ -1,6 +1,6 @@
 ---
 title: "Over Pieter-Jan Deprest"
-description: "Full-stack softwareconsultant gespecialiseerd in complexe domeinen en strakke integraties. Oprichter van Fiscalo, tien jaar engineer bij TenderWolf. Gevestigd in Gent, België."
+description: "Full-stack softwareconsultant gespecialiseerd in complexe domeinen en strakke integraties. Medeoprichter van Fiscalo, tien jaar engineer bij TenderWolf. Gevestigd in Gent, België."
 ---
 
 ## Hoe ik werk

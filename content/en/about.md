@@ -1,6 +1,6 @@
 ---
 title: "About Pieter-Jan Deprest"
-description: "Full-stack software consultant specializing in complex domains and tight integrations. Founder of Fiscalo, ten years as an engineer at TenderWolf. Based in Ghent, Belgium."
+description: "Full-stack software consultant specializing in complex domains and tight integrations. Co-founder of Fiscalo, ten years as an engineer at TenderWolf. Based in Ghent, Belgium."
 ---
 
 ## How I work
