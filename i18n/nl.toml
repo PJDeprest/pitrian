@@ -7,6 +7,12 @@ other = "Werk"
 [contact]
 other = "Contact"
 
+[skipToContent]
+other = "Ga naar inhoud"
+
+[sourceCode]
+other = "broncode"
+
 [toggleTheme]
 other = "Wissel thema"
 
