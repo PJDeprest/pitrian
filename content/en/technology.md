@@ -3,9 +3,7 @@ title: "Technology"
 description: "Tech stack and tools: Java Spring Boot, React, TypeScript, PostgreSQL, Elasticsearch, GCP, Docker, Terraform. Not tied to one stack."
 ---
 
-Technologies I have experience with. I'm not tied to them: when a project needs something else, I learn it.
-
-## My stack
+Technologies I have experience with. I'm not tied to them: when a project needs something else, I learn it. I work with AI intensively and keep exploring how far I can let a model go without giving up on quality.
 
 OS
 : Linux (Fedora)
@@ -30,6 +28,3 @@ DevOps
 
 Testing
 : JUnit, Cypress
-
-Working with AI
-: How far I can let a model go without giving up on quality.

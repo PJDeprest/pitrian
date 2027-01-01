@@ -318,25 +318,41 @@ article {
     }
   }
 
+  // The stack as rooms, in line with the navigation above. Every room is a dt
+  // with its dd below, so the grid fills by column
   dl {
     display: grid;
-    grid-template-columns: max-content minmax(0, 1fr);
-    width: 100%;
-    border: 2px solid var(--ink);
+    grid-auto-flow: column;
+    grid-template-rows: repeat(4, auto);
+    grid-auto-columns: minmax(0, 1fr);
+    column-gap: var(--wall);
+    max-width: none;
+    margin-top: 1em;
+    border: var(--wall) solid var(--ink);
+    background: var(--ink);
   }
 
   dt,
   dd {
-    padding: 7px 12px;
-
-    &:not(:first-of-type) {
-      border-top: 2px solid var(--ink);
-    }
+    padding: 12px 16px;
+    background: var(--bg);
   }
 
   dt {
+    padding-bottom: 0;
+  }
+
+  dd {
+    padding-bottom: 1.2em;
+    font-size: clamp(18px, 1.9vw, 44px);
     font-weight: 700;
-    border-right: 2px solid var(--ink);
+    line-height: 1.15;
+    letter-spacing: -0.04em;
+    overflow-wrap: break-word;
+
+    &:nth-of-type(odd) {
+      border-bottom: var(--wall) solid var(--ink);
+    }
   }
 }
 
@@ -402,6 +418,19 @@ footer {
 
     :not(h1) + h2 + * {
       margin-top: 0;
+    }
+
+    dl {
+      grid-template-rows: repeat(8, auto);
+    }
+
+    dt,
+    dd {
+      padding-inline: 10px;
+    }
+
+    dd:nth-of-type(4n + 2) {
+      border-bottom: var(--wall) solid var(--ink);
     }
   }
 }
