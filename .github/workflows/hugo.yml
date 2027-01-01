@@ -28,12 +28,12 @@ jobs:
       group: build-${{ github.ref }}
       cancel-in-progress: true
     env:
-      HUGO_VERSION: 0.166.0
-      HUGO_SHA256: 0e39b901e3f919f1daae05c8ff64f0c14c8a348ef46886d63f8e6d1bb2653885
+      HUGO_VERSION: 0.174.0
+      HUGO_SHA256: c3367adda12042c316a01adcb5da05ad2bc1780bc8d0edb75ee825123e66146d
       # Dart Sass: the supported Sass implementation. LibSass, which Hugo
       # otherwise falls back to, has been deprecated by the Sass team since 2020.
-      DART_SASS_VERSION: 1.104.1
-      DART_SASS_SHA256: 85f31863aa62a1ba93158105609b94206fe9e17a37ad2855a69c543f83d1abae
+      DART_SASS_VERSION: 2.3.0
+      DART_SASS_SHA256: 984ea3cd59de90485452afba0676abcce7e7bc218c37257c81271fa7e34cd268
     steps:
       - name: Install Hugo CLI
         run: |

@@ -5,8 +5,8 @@ Minimal brutalist website for Pitrian, a Belgian full-stack software consultancy
 ## Development
 
 ### Prerequisites
-- Hugo Extended v0.166.0 or later
-- Dart Sass v1.104.1 or later (must be on `PATH`)
+- Hugo Extended v0.174.0 or later
+- Dart Sass v2.3.0 or later (must be on `PATH`)
 
 Dart Sass is a hard requirement: the stylesheet is transpiled with
 `css.Sass (dict "transpiler" "dartsass")`. Hugo's bundled alternative, LibSass,
