@@ -98,7 +98,7 @@
       "@id": "{{ .Permalink }}#webpage",
       "url": "{{ .Permalink }}",
       "name": "{{ .Title }}",
-      "description": {{ if .Params.description }}"{{ .Params.description }}"{{ else }}"{{ .Site.Params.description }}"{{ end }},
+      "description": {{ if .Description }}"{{ .Description }}"{{ else }}"{{ .Site.Params.description }}"{{ end }},
       "isPartOf": {
         "@type": "WebSite",
         "@id": "{{ $baseURL }}#website"

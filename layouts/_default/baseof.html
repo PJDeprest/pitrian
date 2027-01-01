@@ -10,8 +10,8 @@
   <title>{{ $title }}</title>
 
   {{- $description := .Site.Params.description -}}
-  {{- if .Params.description -}}
-    {{- $description = .Params.description -}}
+  {{- if .Description -}}
+    {{- $description = .Description -}}
   {{- end -}}
   <meta name="description" content="{{ $description }}">
 
