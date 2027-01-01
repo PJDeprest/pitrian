@@ -13,9 +13,6 @@ other = "Skip to content"
 [sourceCode]
 other = "source code"
 
-[toggleTheme]
-other = "Toggle theme"
-
 [notFoundHeading]
 other = "Page not found"
 

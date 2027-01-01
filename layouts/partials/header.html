@@ -1,47 +1,12 @@
 <a href="#main-content" class="skip-link">{{ i18n "skipToContent" }}</a>
 <header>
-  <div class="container">
-    <div class="header-content">
-      <div class="logo">
-        <a href="{{ .Site.Home.RelPermalink }}"><span>{{ .Site.Title }}</span></a>
-      </div>
-      
-      <nav>
-        <ul>
-          {{ range .Site.Menus.main }}
-          <li>
-            {{ $isActive := false }}
-            {{ $menuURL := .URL | relLangURL }}
-            {{ if eq $menuURL $.RelPermalink }}
-              {{ $isActive = true }}
-            {{ end }}
-            {{ if $isActive }}
-              <span class="active">{{ .Name }}</span>
-            {{ else }}
-              <a href="{{ $menuURL }}">{{ .Name }}</a>
-            {{ end }}
-          </li>
-          {{ end }}
-        </ul>
-      </nav>
-      
-      <div class="header-controls">
-        <button id="theme-toggle" aria-label="{{ i18n "toggleTheme" }}">
-          <span class="theme-icon">◐</span>
-        </button>
-        
-        {{ if .IsTranslated }}
-        <div class="lang-switcher">
-          {{ range sort .AllTranslations ".Language.Lang" }}
-            {{ if eq .Language.Lang $.Site.Language.Lang }}
-              <span class="active">{{ .Language.Lang | lower }}</span>
-            {{ else }}
-              <a href="{{ .Permalink }}">{{ .Language.Lang | lower }}</a>
-            {{ end }}
-          {{ end }}
-        </div>
-        {{ end }}
-      </div>
-    </div>
+  <div class="bar">
+    <a class="logo" href="{{ .Site.Home.RelPermalink }}"><img src="{{ "favicon.svg" | relURL }}" width="44" height="44" alt="">{{ .Site.Title }}</a>
+    {{- range .Translations }}
+    <a class="lang" href="{{ .RelPermalink }}" lang="{{ .Language.Lang }}" hreflang="{{ .Language.Lang }}">{{ .Language.Label }}</a>
+    {{- end }}
   </div>
+  {{- if not .IsHome }}
+  {{ partial "rooms.html" . }}
+  {{- end }}
 </header>

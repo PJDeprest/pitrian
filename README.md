@@ -25,19 +25,19 @@ hugo --gc --minify
 - `content/` - Markdown content in English and Dutch
 - `layouts/` - Hugo templates
 - `assets/scss/` - SCSS stylesheets
-- `assets/js/` - Theme toggle script
 - `i18n/` - Translation files
-- `static/` - Static files
+- `static/` - Static files (`favicon.svg` is the mark, `growth.svg` the green pattern)
 
 ### Features
 - Minimal brutalist design
 - Multilingual (NL/EN)
-- Light/dark mode toggle
+- Light/dark mode, following the system setting
+- No JavaScript, no web fonts
 - Responsive layout
 - No tracking or analytics
 
 ### Security notes
-- CSS and JS are fingerprinted and served with Subresource Integrity hashes.
+- The stylesheet is fingerprinted and served with a Subresource Integrity hash.
 - A strict Content-Security-Policy (`default-src 'none'`) is delivered via
   `<meta>`, because GitHub Pages cannot set response headers. `frame-ancestors`
   and `X-Frame-Options` are header-only and therefore cannot be set here.

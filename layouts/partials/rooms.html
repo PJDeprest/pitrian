@@ -1,0 +1,8 @@
+{{- /* The menu as rooms in a floor plan. The home page lays them out large. */ -}}
+{{- $page := . -}}
+<nav class="rooms">
+  {{- range .Site.Menus.main }}
+  {{- $url := .URL | relLangURL }}
+  <a class="room-{{ .Identifier }}" href="{{ $url }}"{{ if eq $url $page.RelPermalink }} aria-current="page"{{ end }}>{{ .Name }}</a>
+  {{- end }}
+</nav>
