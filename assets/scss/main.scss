@@ -22,13 +22,24 @@
   }
 }
 
-// The growth pattern: 12px squares, 220 by 44, standing on its bottom edge
-@mixin growth($side, $drop) {
+// The growth pattern: 12px squares, standing on their bottom edge.
+// ground.svg is the low part, 112 by 44, and repeats across any width
+@mixin ground($drop) {
   background: var(--green);
-  mask-image: url("/growth.svg");
-  mask-size: 2640px 528px;
-  mask-position: $side 0 bottom (-$drop);
-  mask-repeat: no-repeat;
+  mask-image: url("/ground.svg");
+  mask-size: 1344px 528px;
+  mask-position: left 0 bottom (-$drop);
+  mask-repeat: repeat-x;
+}
+
+// growth.svg, 220 by 44, climbs in the right corner. Ground lined up with its
+// left edge carries on beyond it on wide screens
+@mixin growth {
+  background: var(--green);
+  mask-image: url("/growth.svg"), url("/ground.svg");
+  mask-size: 2640px 528px, 1344px 528px;
+  mask-position: right 0 bottom 0, right 2640px bottom 0;
+  mask-repeat: no-repeat, repeat-x;
 }
 
 @mixin on-hover {
@@ -50,7 +61,7 @@ body {
   padding: var(--gutter);
   background: var(--bg);
   color: var(--ink);
-  font: 17px/1.5 Arial, Helvetica, sans-serif;
+  font: clamp(17px, 10px + 0.4vw, 26px)/1.5 Arial, Helvetica, sans-serif;
 }
 
 a {
@@ -174,7 +185,7 @@ main {
     position: absolute;
     inset: 0;
     z-index: -1;
-    @include growth(right, 0px);
+    @include growth;
   }
 
   h1,
@@ -262,7 +273,7 @@ article {
     grid-column: 1 / -1;
     max-width: none;
     padding: 0.28em 0 0.4em;
-    font-size: clamp(44px, 8.6vw, 170px);
+    font-size: clamp(44px, 8.6vw, 240px);
     overflow-wrap: break-word;
   }
 
@@ -270,6 +281,21 @@ article {
     grid-column: 1;
     font-size: clamp(30px, 3.6vw, 60px);
     line-height: 1;
+  }
+
+  // Without headings there is no left column to fill: the text moves under the
+  // title and opens in the large type of the home page
+  &:not(:has(h2)) {
+    > * {
+      grid-column: 1 / -1;
+    }
+
+    h1 + p {
+      font-size: clamp(20px, 2.1vw, 48px);
+      font-weight: 700;
+      line-height: 1.22;
+      letter-spacing: -0.025em;
+    }
   }
 
   // A wall between parts
@@ -336,7 +362,7 @@ footer {
     height: 168px;
     margin: -190px -16px 22px;
     pointer-events: none;
-    @include growth(left, 84px);
+    @include ground(84px);
   }
 
   body:not(.home) & {
@@ -358,7 +384,7 @@ footer {
       "contact contact" 84px / 1fr 1.25fr;
 
     &::before {
-      @include growth(left, 44px);
+      @include ground(44px);
     }
 
     h1 {

@@ -26,7 +26,8 @@ hugo --gc --minify
 - `layouts/` - Hugo templates
 - `assets/scss/` - SCSS stylesheets
 - `i18n/` - Translation files
-- `static/` - Static files (`favicon.svg` is the mark, `growth.svg` the green pattern)
+- `static/` - Static files (`favicon.svg` is the mark, `growth.svg` the green
+  pattern, `ground.svg` its repeating low part)
 
 ### Features
 - Minimal brutalist design
