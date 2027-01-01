@@ -31,8 +31,5 @@ DevOps
 Testing
 : JUnit, Cypress
 
-## Aan het verkennen
-
-**Haskell**: Functioneel programmeren. Dwingt me om problemen anders te benaderen dan ik gewend ben.
-
-**OpenSCAD**: 3D-modellen schrijven in code. Parametrisch en reproduceerbaar, past bij hoe ik denk.
+Werken met AI
+: Hoe ver ik een model kan laten gaan zonder in te boeten aan kwaliteit.

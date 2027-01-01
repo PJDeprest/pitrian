@@ -11,6 +11,8 @@ Ik lever complete oplossingen: van databaseontwerp via backendlogica tot een int
 
 Ik werk het liefst in kleine, hechte teams die een product van begin tot eind in handen hebben. Frontend, backend, database en operations zie ik als één geheel. Korte lijnen en persoonlijk contact werken voor mij het best.
 
+Ik werk intensief met AI en schaaf voortdurend aan mijn eigen manier van werken. In het begin zat ik dicht op elke regel code. Intussen neem ik een stap terug waar de kwaliteit op een andere manier bewaakt kan worden. Het ontwerp, het domeinmodel en de keuzes blijven bij mij.
+
 ## Achtergrond
 
 Ik studeerde economie en internationale betrekkingen aan de UGent. In mijn laatste jaar stond ik mee aan de wieg van TenderWolf. Daar leerde ik programmeren, door het platform mee te bouwen.

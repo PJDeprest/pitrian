@@ -11,6 +11,8 @@ I deliver complete solutions: from database design through backend logic to an i
 
 I prefer small, tight-knit teams that own a product end to end. I treat frontend, backend, database and operations as one whole. Direct communication and personal contact work best for me.
 
+I work with AI intensively and keep refining my own way of working. At first I stayed close to every line of code. Now I step back wherever quality can be safeguarded in other ways. The design, the domain model and the decisions stay with me.
+
 ## Background
 
 I studied economics and international relations at Ghent University. In my final year I helped get TenderWolf off the ground. That's where I learned to program, by building the platform.
