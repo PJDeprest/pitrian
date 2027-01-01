@@ -1,465 +1,420 @@
-// Brutalist + nature aesthetic with concrete and green accents
+// Three colours: concrete, black and forest green. The site is a floor plan
+// with thick walls, and one field of green grows up behind it.
 
 :root {
-  --bg: #d4d4d4;
-  --fg: #1a1a1a;
-  --border: #808080;
-  --accent-green: #1a3d2e;
+  color-scheme: light dark;
+  --bg: #cfcfcb;
+  --ink: #000;
+  --green: #1a3d2e;
   --link: #1a3d2e;
-  --link-hover-bg: #1a3d2e;
-  --link-hover-fg: #f0f0f0;
-  --code-bg: #1a1a1a;
-  --code-fg: #f0f0f0;
+  --on-green: #f0f0f0;
+  --grey: #808080;
+  --wall: clamp(8px, 1vw, 16px);
+  --gutter: max(1.6vw, 12px);
 }
 
-[data-theme="dark"] {
-  --bg: #1a1a1a;
-  --fg: #f0f0f0;
-  --border: #808080;
-  --accent-green: #2d5a47;
-  --link: #2d5a47;
-  --link-hover-bg: #2d5a47;
-  --link-hover-fg: #1a1a1a;
-  --code-bg: #0d0d0d;
-  --code-fg: #f0f0f0;
-}
-
-// Mixins for shared interactive element styles
-@mixin focus-outline {
-  &:focus-visible {
-    outline: 2px solid var(--accent-green);
-    outline-offset: 2px;
-  }
-
-  &:focus:not(:focus-visible) {
-    outline: none;
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #1c1d1c;
+    --ink: #f2f2ee;
+    --green: #2d5a47;
+    --link: #8fb5a0;
   }
 }
 
-// Bordered link: nav and language switcher buttons
-@mixin bordered-link {
-  display: inline-block;
-  text-decoration: none;
-  color: var(--link);
-  border: 1px solid var(--border);
-  padding: 5px 10px;
+// The growth pattern: 12px squares, 220 by 44, standing on its bottom edge
+@mixin growth($side, $drop) {
+  background: var(--green);
+  mask-image: url("/growth.svg");
+  mask-size: 2640px 528px;
+  mask-position: $side 0 bottom (-$drop);
+  mask-repeat: no-repeat;
+}
 
-  &:hover, &:active {
-    background: var(--link-hover-bg);
-    color: var(--link-hover-fg);
+@mixin on-hover {
+  &:hover {
+    background: var(--green);
+    color: var(--on-green);
   }
-
-  @include focus-outline;
-}
-
-// Text link: inline links in article body and footer
-@mixin text-link {
-  color: var(--link);
-  text-decoration: underline;
-
-  &:hover, &:active {
-    background: var(--link-hover-bg);
-    color: var(--link-hover-fg);
-    text-decoration: none;
-  }
-
-  @include focus-outline;
-}
-
-// Active state for nav and language switcher items
-@mixin active-item {
-  display: inline-block;
-  border: 1px solid var(--border);
-  padding: 5px 10px;
-  background: var(--accent-green);
-  color: #f0f0f0;
-  cursor: default;
-}
-
-// Full-width centered layout for header and footer
-@mixin page-width {
-  max-width: 1300px;
-  margin-left: auto;
-  margin-right: auto;
 }
 
 * {
-  margin: 0;
-  padding: 0;
   box-sizing: border-box;
-}
-
-html {
-  font-size: 16px;
-  line-height: 1.5;
+  margin: 0;
 }
 
 body {
-  font-family: 'JetBrains Mono', 'Fira Code', 'SF Mono', 'Consolas', 'Monaco', 'Courier New', monospace;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  padding: var(--gutter);
   background: var(--bg);
-  color: var(--fg);
-  transition: none;
-  font-weight: 400;
+  color: var(--ink);
+  font: 17px/1.5 Arial, Helvetica, sans-serif;
 }
 
-.container {
-  max-width: 800px;
-  margin: 0 auto;
-  padding: 0 20px;
+a {
+  color: var(--link);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 3px;
+
+  @include on-hover;
+
+  &:focus-visible {
+    outline: 4px dashed var(--ink);
+    outline-offset: 3px;
+  }
 }
 
-// Skip to content link - visually hidden, visible on focus
+h1,
+h2 {
+  letter-spacing: -0.05em;
+  line-height: 0.9;
+}
+
 .skip-link {
   position: absolute;
-  top: -40px;
   left: 0;
-  background: var(--accent-green);
-  color: #f0f0f0;
-  padding: 10px 15px;
-  text-decoration: none;
-  font-weight: 700;
-  z-index: 100;
+  top: -100px;
+  z-index: 3;
+  padding: 14px;
+  background: var(--green);
+  color: var(--on-green);
 
   &:focus {
     top: 0;
   }
-
-  @include focus-outline;
 }
 
 // Header
-header {
-  @include page-width;
-  border-bottom: 3px solid var(--accent-green);
-  padding: 20px 0;
-  margin-bottom: 40px;
+.bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
 
-  .header-content {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    flex-wrap: wrap;
-    gap: 20px;
-  }
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding-right: 12px;
+  color: var(--ink);
+  font-size: 24px;
+  font-weight: 700;
+  letter-spacing: -0.04em;
+  text-decoration: none;
 
-  .logo a {
-    display: inline-block;
-    font-size: 1.5rem;
-    font-weight: 700;
-    text-decoration: none;
-    background: var(--accent-green);
-    color: #f0f0f0;
-    text-transform: uppercase;
-    letter-spacing: 0.05em;
-    padding: 5px 10px;
-    transform: skewX(-10deg);
+  img {
+    display: block;
+  }
+}
 
-    span {
-      display: inline-block;
-      transform: skewX(10deg);
-    }
+.lang {
+  padding: 9px 14px;
+  border: 1px solid var(--grey);
+  color: var(--ink);
+  text-decoration: none;
+}
 
-    @include focus-outline;
-  }
-  
-  nav ul {
-    list-style: none;
-    display: flex;
-    gap: 20px;
-    flex-wrap: wrap;
-  }
-  
-  nav a {
-    @include bordered-link;
-  }
+// Rooms: outlines double as walls, so neighbours share one
+.rooms {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: var(--wall);
+  border: var(--wall) solid var(--ink);
+  background: var(--ink);
 
-  nav .active {
-    @include active-item;
-  }
-  
-  .header-controls {
-    display: flex;
-    gap: 10px;
-    align-items: center;
-  }
-  
-  #theme-toggle {
-    display: inline-block;
+  a {
+    padding: 12px 16px;
     background: var(--bg);
-    border: 1px solid var(--border);
-    color: var(--fg);
-    padding: 5px 10px;
-    cursor: pointer;
-    font-family: inherit;
-    font-size: 1rem;
-    line-height: 1.5;
+    color: var(--ink);
+    font-size: clamp(18px, 1.9vw, 28px);
+    font-weight: 700;
+    line-height: 1.1;
+    letter-spacing: -0.04em;
+    text-decoration: none;
 
-    &:hover {
-      background: var(--link-hover-bg);
-      color: var(--link-hover-fg);
+    @include on-hover;
+
+    &[aria-current] {
+      background: var(--green);
+      color: var(--on-green);
     }
 
-    // Green background for active dark mode
-    &[data-theme-current="dark"] {
-      background: var(--accent-green);
-      color: #f0f0f0;
-
-      &:hover {
-        background: var(--link-hover-bg);
-        color: var(--link-hover-fg);
-      }
+    &:focus-visible {
+      outline: 4px dashed var(--on-green);
+      outline-offset: -8px;
+      background: var(--green);
+      color: var(--on-green);
     }
-
-    @include focus-outline;
   }
-  
-  .lang-switcher {
-    display: flex;
-    gap: 10px;
+}
+
+main {
+  flex: 1;
+}
+
+// Home: the whole plan
+.plan {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  display: grid;
+  gap: var(--wall);
+  grid-template:
+    "title title title" auto
+    "intro intro work" minmax(190px, auto)
+    "about technology work" 230px
+    "contact contact contact" 96px / 1fr 1.25fr 1fr;
+  border: var(--wall) solid var(--ink);
+
+  &::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    @include growth(right, 0px);
+  }
+
+  h1,
+  .intro,
+  .rooms a {
+    min-width: 0;
+    outline: var(--wall) solid var(--ink);
+  }
+
+  h1 {
+    grid-area: title;
+    padding: 0.07em 0.05em 0.13em max(0.07em, 13px);
+    font-size: clamp(50px, 12.5vw, 260px);
+    line-height: 0.84;
+  }
+
+  .intro {
+    grid-area: intro;
+    padding: 12px 16px;
+
+    p:first-child {
+      max-width: 34em;
+      margin-bottom: 0.6em;
+      font-size: clamp(20px, 2.1vw, 34px);
+      font-weight: 700;
+      line-height: 1.22;
+      letter-spacing: -0.025em;
+    }
+  }
+
+  .rooms {
+    display: contents;
 
     a {
-      @include bordered-link;
-    }
+      background: none;
+      font-size: clamp(22px, 2.7vw, 44px);
+      line-height: 1;
 
-    .active {
-      @include active-item;
+      &:hover,
+      &:focus-visible {
+        background: var(--green);
+      }
+
+      &:focus-visible {
+        outline: var(--wall) solid var(--ink);
+        text-decoration: underline;
+      }
+    }
+  }
+
+  @each $room in work, about, technology, contact {
+    .room-#{$room} {
+      grid-area: $room;
+    }
+  }
+
+  // The ground everything grows from
+  .rooms .room-contact {
+    background: var(--green);
+    color: var(--on-green);
+
+    &:hover,
+    &:focus-visible {
+      background: var(--ink);
+      color: var(--bg);
     }
   }
 }
 
-// Main content
-main {
-  min-height: calc(100vh - 250px);
-  padding: 20px 0;
-}
-
+// Text pages: headings on the left, text on the right
 article {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr);
+  gap: 0.9em 3vw;
+  align-items: start;
+  padding-bottom: 40px;
+
+  > * {
+    grid-column: 2;
+    max-width: 42em;
+  }
+
   h1 {
-    font-size: 2rem;
-    margin-bottom: 30px;
-    border-bottom: 3px solid var(--accent-green);
-    padding-bottom: 10px;
-    font-weight: 700;
-    text-transform: uppercase;
-    letter-spacing: 0.03em;
+    grid-column: 1 / -1;
+    max-width: none;
+    padding: 0.28em 0 0.4em;
+    font-size: clamp(44px, 8.6vw, 170px);
+    overflow-wrap: break-word;
   }
 
   h2 {
-    font-size: 1.5rem;
-    margin: 30px 0 20px;
-    border-bottom: 2px solid var(--border);
-    padding-bottom: 5px;
-    font-weight: 700;
+    grid-column: 1;
+    font-size: clamp(30px, 3.6vw, 60px);
+    line-height: 1;
   }
 
-  h3 {
-    font-size: 1.25rem;
-    margin: 25px 0 15px;
-    font-weight: 700;
-  }
-  
-  p {
-    margin-bottom: 20px;
-  }
-  
-  ul, ol {
-    margin-left: 30px;
-    margin-bottom: 20px;
-  }
-  
-  li {
-    margin-bottom: 10px;
-  }
-  
-  a {
-    @include text-link;
-  }
-  
-  strong {
-    font-weight: 700;
-  }
+  // A wall between parts
+  :not(h1) + h2 {
+    margin-top: calc(40px + var(--wall) + 18px);
 
-  [data-theme="dark"] & strong {
-    color: var(--accent-green);
-  }
+    + * {
+      margin-top: calc(40px + var(--wall) + 18px);
+    }
 
-  em {
-    font-weight: 700;
-    text-decoration: underline;
-  }
-
-  code {
-    background: var(--code-bg);
-    color: var(--code-fg);
-    padding: 2px 5px;
-    font-family: inherit;
-    border: 1px solid var(--border);
-  }
-
-  pre {
-    background: var(--code-bg);
-    color: var(--code-fg);
-    padding: 15px;
-    overflow-x: auto;
-    margin-bottom: 20px;
-    border: 2px solid var(--border);
-
-    code {
-      background: none;
-      padding: 0;
-      border: none;
+    // Positioned against the article, so it runs across both columns
+    &::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 0;
+      height: var(--wall);
+      margin-top: calc(-18px - var(--wall));
+      background: var(--ink);
     }
   }
 
-  blockquote {
-    border-left: 4px solid var(--accent-green);
-    padding-left: 20px;
-    margin: 20px 0;
+  dl {
+    display: grid;
+    grid-template-columns: max-content minmax(0, 1fr);
+    width: 100%;
+    border: 2px solid var(--ink);
   }
 
-  .page-lede {
-    font-weight: 700;
-    margin-bottom: 30px;
-  }
+  dt,
+  dd {
+    padding: 7px 12px;
 
-  .page-closing {
-    border-top: 3px solid var(--accent-green);
-    padding-top: 30px;
-    margin-top: 40px;
-    font-weight: 700;
-
-    p:last-child {
-      margin-bottom: 0;
+    &:not(:first-of-type) {
+      border-top: 2px solid var(--ink);
     }
+  }
+
+  dt {
+    font-weight: 700;
+    border-right: 2px solid var(--ink);
   }
 }
 
-// Footer
+// Footer: text pages end on the same ground
 footer {
-  @include page-width;
-  border-top: 3px solid var(--accent-green);
-  padding: 20px 0;
-  margin-top: 40px;
-
-  p {
-    text-align: center;
-    font-size: 0.9rem;
-  }
+  margin-top: 24px;
+  padding: 22px 16px;
+  background: var(--green);
+  color: var(--on-green);
 
   a {
-    @include text-link;
+    color: inherit;
+
+    &:hover {
+      background: none;
+      text-decoration-thickness: 4px;
+    }
+  }
+
+  body:not(.home) &::before {
+    content: "";
+    display: block;
+    height: 168px;
+    margin: -190px -16px 22px;
+    pointer-events: none;
+    @include growth(left, 84px);
+  }
+
+  body:not(.home) & {
+    margin-top: 168px;
   }
 }
 
-// Responsive adjustments
-@media (max-width: 768px) {
-  header {
-    .header-content {
-      display: grid;
-      grid-template-columns: 1fr auto;
-      grid-template-areas:
-        "logo controls"
-        "nav nav"
-        "lang lang";
-      gap: 15px;
-      align-items: start;
-    }
-
-    .logo {
-      grid-area: logo;
-      align-self: center;
-    }
-
-    nav {
-      grid-area: nav;
-      width: 100%;
-
-      ul {
-        justify-content: flex-start;
-        gap: 10px;
-      }
-    }
-
-    .header-controls {
-      grid-area: controls;
-      align-self: center;
-
-      .lang-switcher {
-        display: none; // Hide from controls, will show separately
-      }
-    }
-
-    // Show language switcher in its own row
-    .lang-switcher {
-      grid-area: lang;
-      display: flex !important;
-      gap: 10px;
-    }
-  }
-}
-
-// Print stylesheet
-// Direct property overrides use !important to beat data-theme attribute styles and
-// runtime JS-applied values; CSS variables below do not need it.
-@media print {
-  // Override CSS variables to force light theme with black text and borders for printing
-  :root,
-  [data-theme="dark"] {
-    --bg: #fff;
-    --fg: #000;
-    --border: #000;
-    --accent-green: #000;
-    --link: #000;
-    --link-hover-bg: transparent;
-    --link-hover-fg: #000;
-    --code-bg: #f5f5f5;
-    --code-fg: #000;
+@media (max-width: 700px) {
+  .rooms {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
-  // Hide navigation and skip link
-  .skip-link,
-  header,
-  footer {
-    display: none !important;
+  .plan {
+    grid-template:
+      "title title" auto
+      "intro intro" auto
+      "work work" 100px
+      "about technology" 190px
+      "contact contact" 84px / 1fr 1.25fr;
+
+    &::before {
+      @include growth(left, 44px);
+    }
+
+    h1 {
+      font-size: 17.6vw;
+    }
   }
 
-  // Force light theme for printing
-  body {
-    background: #fff !important;
-    color: #000 !important;
-  }
-
-  // Target specific elements for color reset
-  main {
-    background: transparent !important;
-  }
-
-  // Article content
   article {
-    // Ensure borders are black (variables handle colors now)
-    h1,
+    grid-template-columns: minmax(0, 1fr);
+
+    > *,
     h2 {
-      border-bottom-color: #000 !important;
+      grid-column: 1;
     }
 
-    // Show URLs only for truly external links (exclude pitrian.be)
+    :not(h1) + h2 + * {
+      margin-top: 0;
+    }
+  }
+}
+
+@media print {
+  :root {
+    --bg: #fff;
+    --ink: #000;
+    --green: #000;
+    --link: #000;
+  }
+
+  header,
+  footer,
+  .skip-link,
+  .plan .rooms,
+  .plan::before {
+    display: none;
+  }
+
+  article {
+    display: block;
+
+    > * {
+      margin-bottom: 0.9em;
+    }
+
+    h1 {
+      font-size: 32pt;
+    }
+
+    h2 {
+      font-size: 18pt;
+    }
+
+    // Show URLs for external links
     a[href^="http"]:not([href*="pitrian.be"])::after {
       content: " (" attr(href) ")";
-      font-size: 0.9em;
       font-weight: normal;
-    }
-
-    // Ensure solid borders on code elements
-    code {
-      border-color: #000 !important;
-    }
-
-    pre {
-      border-color: #000 !important;
-    }
-
-    blockquote {
-      border-left-color: #000 !important;
     }
   }
 }

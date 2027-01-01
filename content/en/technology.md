@@ -7,21 +7,29 @@ Technologies I have experience with. I'm not tied to them: when a project needs 
 
 ## My stack
 
-**OS:** Linux (Fedora)
+OS
+: Linux (Fedora)
 
-**Backend:** Java Spring Boot
+Backend
+: Java Spring Boot
 
-**Frontend:** React, TypeScript, SCSS, Redux
+Frontend
+: React, TypeScript, SCSS, Redux
 
-**Databases:** PostgreSQL, MySQL
+Databases
+: PostgreSQL, MySQL
 
-**Search:** Elasticsearch
+Search
+: Elasticsearch
 
-**Infrastructure:** GCP, Heroku, AWS
+Infrastructure
+: GCP, Heroku, AWS
 
-**DevOps:** Docker, Terraform, Ansible, GitHub Actions
+DevOps
+: Docker, Terraform, Ansible, GitHub Actions
 
-**Testing:** JUnit, Cypress
+Testing
+: JUnit, Cypress
 
 ## Exploring
 

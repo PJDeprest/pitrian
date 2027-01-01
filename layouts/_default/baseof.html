@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <!-- GitHub Pages cannot set response headers, so the policy is delivered via meta.
        frame-ancestors/X-Frame-Options are header-only and cannot be set here. -->
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
   {{- $title := partial "page-title.html" . -}}
   <title>{{ $title }}</title>
 
@@ -51,7 +51,7 @@
   <!-- Schema.org structured data for SEO and AI optimization -->
   {{ partial "schema.html" . }}
 </head>
-<body>
+<body{{ if .IsHome }} class="home"{{ end }}>
   {{ partial "header.html" . }}
   
   <main id="main-content">
@@ -59,8 +59,5 @@
   </main>
   
   {{ partial "footer.html" . }}
-  
-  {{ $themeJS := resources.Get "js/theme.js" | resources.Minify | fingerprint }}
-  <script src="{{ $themeJS.Permalink }}" integrity="{{ $themeJS.Data.Integrity }}" defer></script>
 </body>
 </html>
