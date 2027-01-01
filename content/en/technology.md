@@ -3,7 +3,7 @@ title: "Technology"
 description: "Tech stack and tools: Java Spring Boot, React, TypeScript, PostgreSQL, Elasticsearch, GCP, Docker, Terraform. Not tied to one stack."
 ---
 
-Technologies I work with daily. I'm not tied to them: when a project needs something else, I learn it.
+Technologies I have experience with. I'm not tied to them: when a project needs something else, I learn it.
 
 ## My stack
 

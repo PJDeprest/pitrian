@@ -7,6 +7,12 @@ other = "Work"
 [contact]
 other = "Contact"
 
+[skipToContent]
+other = "Skip to content"
+
+[sourceCode]
+other = "source code"
+
 [toggleTheme]
 other = "Toggle theme"
 

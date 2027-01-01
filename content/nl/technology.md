@@ -3,7 +3,7 @@ title: "Technologie"
 description: "Tech stack en tools: Java Spring Boot, React, TypeScript, PostgreSQL, Elasticsearch, GCP, Docker, Terraform. Niet gebonden aan één stack."
 ---
 
-Technologieën waarmee ik dagelijks werk. Ik zit er niet aan vast: vraagt een project iets anders, dan leer ik dat.
+Technologieën waarmee ik ervaring heb. Ik zit er niet aan vast: vraagt een project iets anders, dan leer ik dat.
 
 ## Mijn stack
 

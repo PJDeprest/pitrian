@@ -1,6 +1,6 @@
 ---
 title: "Over Pieter-Jan Deprest"
-description: "Full-stack softwareconsultant gespecialiseerd in complexe domeinen en strakke integraties. Medeoprichter van TenderWolf, oprichter van Fiscalo. Gevestigd in Gent, België."
+description: "Full-stack softwareconsultant gespecialiseerd in complexe domeinen en strakke integraties. Medeoprichter van Fiscalo, tien jaar engineer bij TenderWolf. Gevestigd in Gent, België."
 ---
 
 ## Hoe ik werk
@@ -13,11 +13,11 @@ Ik werk het liefst in kleine, hechte teams die een product van begin tot eind in
 
 ## Achtergrond
 
-Ik studeerde economie en internationale betrekkingen aan de UGent. In mijn laatste jaar raakte ik betrokken bij TenderWolf. Daar leerde ik programmeren, door het platform mee te bouwen.
+Ik studeerde economie en internationale betrekkingen aan de UGent. In mijn laatste jaar stond ik mee aan de wieg van TenderWolf. Daar leerde ik programmeren, door het platform mee te bouwen.
 
-Ik ben medeoprichter van TenderWolf en groeide door tot lead engineer. Tien jaar lang bouwde ik mee aan het aanbestedingsplatform, van analyse en design tot deployment en operations.
+Later werd ik aandeelhouder en nam ik de technische leiding in een klein team. Tien jaar lang bouwde ik mee aan het aanbestedingsplatform, van analyse en design tot deployment en operations.
 
-In 2020 richtte ik Fiscalo op met enkele vrienden, als zijproject. Tijdens de coronalockdowns kreeg het vleugels. Fiscalo is een loonapplicatie voor Belgische accountants: een vertaling van complexe fiscale wetgeving naar werkbare software. In 2025 nam Securex, een van de grootste sociaal secretariaten van België, Fiscalo over.
+In 2020 richtte ik Fiscalo op met enkele vrienden, als zijproject. Tijdens de coronalockdowns kreeg het vleugels. Fiscalo is een rekentool waarmee Belgische accountants de verloning van bedrijfsleiders berekenen: een vertaling van complexe fiscale wetgeving naar werkbare software. In 2025 nam Securex, een van de grootste sociaal secretariaten van België, Fiscalo over.
 
 Sindsdien werk ik als consultant bij Securex. Het volledige Fiscalo-team stapte mee over. Het eerste jaar bouwden we het product om tot de Bedrijfsleiderstool, afgestemd op wat Securex nodig had. Daarna stapte ik over naar het architectenteam. In de praktijk werk ik vooral in een productteam dat zich volledig op één product toelegt, waar architectuur, analyse en ontwikkeling in dezelfde handen liggen.
 
