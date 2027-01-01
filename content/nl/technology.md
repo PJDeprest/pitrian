@@ -3,9 +3,7 @@ title: "Technologie"
 description: "Tech stack en tools: Java Spring Boot, React, TypeScript, PostgreSQL, Elasticsearch, GCP, Docker, Terraform. Niet gebonden aan één stack."
 ---
 
-Technologieën waarmee ik ervaring heb. Ik zit er niet aan vast: vraagt een project iets anders, dan leer ik dat.
-
-## Mijn stack
+Technologieën waarmee ik ervaring heb. Ik zit er niet aan vast: vraagt een project iets anders, dan leer ik dat. Ik werk intensief met AI en verken hoe ver ik een model kan laten gaan zonder in te boeten aan kwaliteit.
 
 OS
 : Linux (Fedora)
@@ -30,6 +28,3 @@ DevOps
 
 Testing
 : JUnit, Cypress
-
-Werken met AI
-: Hoe ver ik een model kan laten gaan zonder in te boeten aan kwaliteit.
